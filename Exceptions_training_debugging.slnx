@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Exceptions_training_debugging/Exceptions_training_debugging.vcxproj" Id="24b204d5-a2b4-4a84-9a71-400bac0bfa70" />
+</Solution>
