@@ -34,7 +34,7 @@ int parseInteger(const string& text, int lineNumber) {
   return value;
 }
 
-void calculateRectangle(int firstSide, int secondSide, int& area,int& perimeter) {
+void calculateRectangle(int firstSide, int secondSide, int& area, int& perimeter) {
   if (firstSide < minSideLength || firstSide > maxSideLength) {
     throw out_of_range("Первая сторона должна быть от 1 до 1000 см");
   }
@@ -61,7 +61,7 @@ int main() {
     ifstream inputFile(fileName);
 
     if (!inputFile.is_open()) {
-      throw runtime_error("Не удалось открыть файл input.txt");
+      throw runtime_error("Не удалось открыть файл" + fileName);
     }
 
     if (!getline(inputFile, firstLine)) {
